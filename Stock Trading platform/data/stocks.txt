@@ -1,0 +1,8 @@
+AAPL,Apple Inc.,178.96,1.06
+MSFT,Microsoft Corp.,403.06,-0.55
+GOOGL,Alphabet Inc.,151.95,1.26
+AMZN,Amazon.com Inc.,163.57,0.6
+TSLA,Tesla Inc.,170.92,0.7
+NVDA,NVIDIA Corp.,846.13,-1.28
+NFLX,Netflix Inc.,581.96,0.94
+META,Meta Platforms,526.27,-1.08
